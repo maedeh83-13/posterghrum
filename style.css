@@ -85,7 +85,12 @@
 .single_row{
     display: flex;
     justify-content: center;
-    width: 50%;
+    width: 100%;
+    margin-bottom: 12px;
+}
+.single_row >a{
+    width: 60%;
+
 }
 .poster-desc{
     font-size: 0.85rem;
